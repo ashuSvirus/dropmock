@@ -1,5 +1,5 @@
 services:
-  imd:
+  dropmock:
     build: .
     ports:
       - "4310:4310"

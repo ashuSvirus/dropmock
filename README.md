@@ -1,6 +1,6 @@
-# imd
+# dropmock
 
-Instant mock from definition. Paste an OpenAPI spec, get a live mock server. Nothing else to set.
+Drop an OpenAPI spec, get a live mock server. Nothing else to set.
 
 OpenAPI 3 and Swagger 2, YAML or JSON.
 
@@ -25,7 +25,7 @@ Open [http://localhost:4310](http://localhost:4310). Health is at `/api/health`.
 
 ## Use
 
-Drop or paste a spec in the UI. imd stands up a mock at `/m/<id>` and shows live request/response traffic plus the operations from the spec.
+Drop or paste a spec in the UI. dropmock stands up a mock at `/m/<id>` and shows live request/response traffic plus the operations from the spec.
 
 From the terminal:
 
