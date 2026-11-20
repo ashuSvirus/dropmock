@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>imd — spec in, mock out</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bench" id="bench">
+      <header class="mast">
+        <div class="wordmark">imd</div>
+        <p id="mast-copy">Drop an OpenAPI spec. A mock server comes up. Nothing else to set.</p>
+        <div class="server-status" id="server-status" hidden>
+          <span class="lamp" id="lamp" aria-hidden="true"></span>
+          <strong id="status-label">Standby</strong>
+          <span id="spec-title"></span>
+          <span id="status-ops"></span>
+          <span id="status-reqs"></span>
+          <span id="status-last"></span>
+        </div>
+      </header>
+
+      <section class="slot" id="intake" aria-labelledby="slot-title">
+        <h1 id="slot-title">Spec</h1>
+        <label class="drop" for="spec">
+          <textarea
+            id="spec"
+            spellcheck="false"
+            placeholder="Paste OpenAPI YAML or JSON, or drop a .yaml / .json file here"
+          ></textarea>
+        </label>
+        <div class="slot-bar">
+          <button type="button" id="sample">Load sample</button>
+          <p id="parse-msg" role="status"></p>
+        </div>
+      </section>
+
+      <section class="board" id="board" hidden>
+        <div class="board-head">
+          <div class="url-row">
+            <code id="base-url"></code>
+            <button type="button" id="copy">Copy</button>
+            <button type="button" id="new-spec" class="quiet">New spec</button>
+          </div>
+        </div>
+        <div class="board-body">
+          <section class="tape" aria-labelledby="tape-title">
+            <h2 id="tape-title">Traffic</h2>
+            <p id="tape-empty">No requests yet. Call the mock URL or try an operation.</p>
+            <ol id="traffic" class="traffic"></ol>
+          </section>
+          <aside class="ops-pane" aria-labelledby="ops-title">
+            <h2 id="ops-title">Operations</h2>
+            <input
+              type="search"
+              id="ops-search"
+              placeholder="Filter by path, method, or name"
+              autocomplete="off"
+            />
+            <p id="ops-count"></p>
+            <ul id="ops" class="ops"></ul>
+          </aside>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
