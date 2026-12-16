@@ -54,7 +54,7 @@ function showIntake() {
   intakeEl.hidden = false;
   boardEl.hidden = true;
   mastCopy.hidden = false;
-  mastCopy.textContent = "Drop an OpenAPI spec. A mock server comes up. Nothing else to set.";
+  mastCopy.textContent = "Drop an OpenAPI spec. A mock server comes up. Spec and data stay on your machine.";
   setServerStatus("standby");
   statusOps.textContent = "";
   statusReqs.textContent = "";

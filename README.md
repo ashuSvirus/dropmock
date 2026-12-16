@@ -1,6 +1,6 @@
 # dropmock
 
-Drop an OpenAPI spec, get a live mock server. Nothing else to set.
+Drop an OpenAPI spec, get a live mock server. Spec and data stay on your machine.
 
 OpenAPI 3 and Swagger 2, YAML or JSON.
 
